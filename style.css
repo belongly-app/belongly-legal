@@ -1,0 +1,203 @@
+/* Belongly Legal Pages — Brand palette */
+:root {
+  --forest: #2D5A30;
+  --gold: #8B6914;
+  --cream: #F5F0E8;
+  --ink: #1F2A1F;
+  --muted: #6B6558;
+  --rule: #D8D1C2;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  padding: 48px 24px 96px;
+  min-height: 100vh;
+}
+
+main {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+/* Landing page */
+header {
+  text-align: center;
+  margin-bottom: 64px;
+  padding-top: 32px;
+}
+
+.mark {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+header h1 {
+  font-family: "Georgia", "Times New Roman", serif;
+  font-size: 42px;
+  font-weight: 400;
+  color: var(--forest);
+  letter-spacing: -0.5px;
+  margin-bottom: 8px;
+}
+
+.tagline {
+  color: var(--muted);
+  font-style: italic;
+  font-size: 16px;
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  border-top: 1px solid var(--rule);
+  margin-bottom: 64px;
+}
+
+.links a {
+  display: grid;
+  grid-template-columns: 48px 1fr 32px;
+  align-items: center;
+  padding: 20px 4px;
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 1px solid var(--rule);
+  transition: background 0.15s ease;
+}
+
+.links a:hover {
+  background: rgba(45, 90, 48, 0.04);
+}
+
+.links .num {
+  font-family: "Georgia", serif;
+  color: var(--gold);
+  font-size: 14px;
+}
+
+.links .label {
+  font-size: 18px;
+}
+
+.links .arrow {
+  text-align: right;
+  color: var(--muted);
+}
+
+footer {
+  text-align: center;
+  color: var(--muted);
+  font-size: 14px;
+  margin-top: 48px;
+}
+
+footer p { margin-bottom: 8px; }
+footer .contact {
+  color: var(--forest);
+  font-family: "SF Mono", "Menlo", monospace;
+  font-size: 13px;
+}
+
+/* Document pages */
+.doc-header {
+  margin-bottom: 48px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.doc-header .back {
+  display: inline-block;
+  color: var(--forest);
+  text-decoration: none;
+  font-size: 14px;
+  margin-bottom: 24px;
+}
+.doc-header .back:hover { text-decoration: underline; }
+
+.doc-header h1 {
+  font-family: "Georgia", "Times New Roman", serif;
+  font-size: 36px;
+  font-weight: 400;
+  color: var(--forest);
+  letter-spacing: -0.3px;
+  margin-bottom: 8px;
+}
+
+.doc-header .meta {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+article h2 {
+  font-family: "Georgia", serif;
+  font-size: 22px;
+  font-weight: 400;
+  color: var(--ink);
+  margin-top: 40px;
+  margin-bottom: 12px;
+}
+
+article h2 .num {
+  color: var(--gold);
+  font-size: 16px;
+  margin-right: 8px;
+}
+
+article p {
+  margin-bottom: 16px;
+  color: var(--ink);
+}
+
+article ul {
+  margin: 0 0 16px 20px;
+  padding-left: 0;
+}
+
+article li {
+  margin-bottom: 8px;
+}
+
+article a {
+  color: var(--forest);
+  text-decoration: underline;
+  text-decoration-color: var(--rule);
+  text-underline-offset: 3px;
+}
+
+article a:hover {
+  text-decoration-color: var(--forest);
+}
+
+.doc-footer {
+  margin-top: 64px;
+  padding-top: 24px;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: 14px;
+}
+
+@media (max-width: 480px) {
+  body { padding: 32px 20px 64px; font-size: 16px; }
+  header h1 { font-size: 36px; }
+  .doc-header h1 { font-size: 28px; }
+  article h2 { font-size: 19px; }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --cream: #1A1814;
+    --ink: #E8E2D4;
+    --muted: #8A8475;
+    --rule: #2E2A22;
+    --forest: #7BAA7F;
+    --gold: #C9A664;
+  }
+}
